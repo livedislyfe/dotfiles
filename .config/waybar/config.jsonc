@@ -38,7 +38,7 @@
     "format": "{load}%  ",
   },
   "memory": {
-	"interval": 30,
+	"interval": 2,
 	"format": "{percentage}% ",
 	"tooltip-format": "{used:0.1f}G/{total:0.1f}G ",
 	"max-length": 10
@@ -83,7 +83,7 @@
     },
   },
   "pulseaudio": {
-    "format": "{icon} {volume}%",
+    "format": "{volume}% {icon}",
     "tooltip": false,
     "format-muted": " muted",
     "on-click": "pamixer -t",

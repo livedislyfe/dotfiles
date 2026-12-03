@@ -1,6 +1,6 @@
 { config, pkgs, ... }: {
   imports = [
-    # ./sddm.nix
+    ./sddm.nix
     ./bootloader.nix
     ./locales.nix
     ./network.nix

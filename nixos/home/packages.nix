@@ -23,6 +23,9 @@
     awww # wallpaper daemon
     pwvucontrol
     pamixer
+    grim
+    slurp
+    wayfreeze
 
     # Apps
     obsidian

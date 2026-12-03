@@ -20,11 +20,15 @@ btop = "btop"
 
 # exit
 "SUPER+m" = "quit"
-"ALT+q" = "killclient,"
+"ALT+w" = "killclient,"
 
 # workspace overview
 "SUPER+Tab" = "toggleworkspaceoverview,all"
 "ALT+Tab" = "overcircle,next"
+
+# screenshots
+"SUPER+s" = "spawn_shell,grim $HOME/Pictures/Screenshots/$(date +%Y%m%d%H%M%S).png"
+"SUPER+SHIFT+s" = 'spawn_shell,g=$(slurp -d) && [ -n "$g" ] && grim -g "$g" $HOME/Pictures/Screenshots/$(date +%Y%m%d%H%M%S).png'
 
 # switch window focus
 "ALT+Left" = "focusdir,left"
@@ -41,7 +45,7 @@ btop = "btop"
 # switch window status
 "SUPER+g" = "toggleglobal,"
 "ALT+backslash" = "togglefloating,"
-"ALT+a" = "togglemaximizescreen,"
+"ALT+m" = "togglemaximizescreen,"
 "ALT+f" = "togglefullscreen,"
 "ALT+SHIFT+f" = "togglefakefullscreen,"
 "SUPER+i" = "minimized,"
