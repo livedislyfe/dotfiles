@@ -1,3 +1,7 @@
+[var]
+reload_waybar = "/home/mandations/.config/mango/reload.sh"
+btop = "btop"
+
 [bind.default]
 
 # Key Bindings
@@ -8,9 +12,11 @@
 # reload waybar
 "SUPER+ALT+R" = "spawn,$reload_waybar"
 
+
 # menu and terminal
 "Alt+space" = "spawn,rofi -show drun"
 "Alt+Return" = "spawn,foot"
+"Ctrl+SHIFT+Escape" = "spawn,$btop"
 
 # exit
 "SUPER+m" = "quit"

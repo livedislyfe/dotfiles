@@ -1,2 +1,3 @@
 [var]
 reload_waybar = "/home/mandations/.config/mango/reload.sh"
+btop = "btop"
