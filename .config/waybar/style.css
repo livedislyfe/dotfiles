@@ -1,0 +1,61 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: CaskaydiaCove Nerd Font;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(44, 56, 64, 0.9);
+    color: #a8d4fd;
+}
+
+.modules-right > widget > * {
+    margin: 0 4px;
+    padding: 0 6px;
+}
+
+#icon {
+    margin: 0px 12px;
+    font-size: 20px;
+}
+
+#workspaces {
+    border-color: #a8d4fd;
+    background: rgba(44, 56, 64, 0.9);
+    padding: 0 6px;
+}
+
+#workspaces button {
+  background: none;
+  color: #92b7da;
+}
+
+#workspaces button.hidden {
+  color: #6d879f;
+  background-color: transparent;
+}
+
+#workspaces button.visible {
+  color: #92b7da;
+}
+
+#workspaces button:hover {
+  color: #85befd;
+}
+
+#workspaces button.active {
+  background-color: #92b7da;
+  color: #282828;
+}
+
+#workspaces button.urgent {
+  background-color: #fc5ef0;
+  color: #282828;
+}
+
+#workspaces button.overview {
+  background-color: #fc5ef0;
+  color: #282828;
+}

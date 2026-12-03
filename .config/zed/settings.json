@@ -1,0 +1,95 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "prettier": {
+    "parser": ""
+  },
+  "ui_font_family": "CaskaydiaCove Nerd Font Propo",
+  "buffer_font_family": "CaskaydiaCove Nerd Font",
+  "terminal": {
+    "font_family": "CaskaydiaCove Nerd Font"
+  },
+  "agent": {
+    "default_model": {
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "enable_thinking": true,
+      "effort": "minimal"
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "ui_font_size": 11.0,
+  "buffer_font_size": 10.0,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "One Dark",
+  },
+  "theme_overrides": {
+    "One Dark": {
+      "border": "#36434DFF",
+      "border.variant": "#36434DFF",
+      "border.focused": "#576C7DFF",
+      "border.selected": "#6B8499FF",
+      "border.disabled": "#394854FF",
+      "elevated_surface.background": "#242C30FF",
+      "surface.background": "#242C30FF",
+      "background": "#1E262BFF",
+      "element.hover": "#92B7DA8A",
+      "element.active": "#92B7DA5E",
+      "ghost_element.active": "#92B7DA5E",
+      "text": "#A8D4FDFF",
+      "text.muted": "#8CAECFFF",
+      "text.placeholder": "#92B7DAFF",
+      "text.disabled": "#92B7DAFF",
+      "text.accent": "#92B7DAFF",
+      "icon": "#A8D4FDFF",
+      "icon.muted": "#8CAECFFF",
+      "icon.disabled": "#92B7DAFF",
+      "icon.accent": "#92B7DAFF",
+      "status_bar.background": "#1E262BFF",
+      "title_bar.background": "#1E262BFF",
+      "toolbar.background": "#181E21FF",
+      "tab_bar.background": "#242C30FF",
+      "tab.inactive_background": "#242C30FF",
+      "tab.active_background": "#181E21FF",
+      "panel.background": "#242C30FF",
+      "panel.focused_border": "#576C7DFF",
+      "pane.focused_border": "#576C7DFF",
+      "scrollbar.thumb.background": "#A8D4FD47",
+      "scrollbar.thumb.hover_background": "#A8D4FD69",
+      "scrollbar.track.background": "#FF000000",
+      "scrollbar.track.border": "#36434DFF",
+      "editor.background": "#181E21FF",
+      "editor.gutter.background": "#181E21FF",
+      "editor.subheader.background": "#242C30FF",
+      "editor.active_line.background": "#33414AFF",
+      "editor.highlighted_line.background": "#242C30FF",
+      "editor.line_number": "#435666FF",
+      "editor.active_line_number": "#90B4D4FF",
+      "editor.hover_line_number": "#67839CFF",
+      "link_text.hover": "#92B7DAFF",
+      "panel.indent_guide": "#435666FF",
+      "panel.indent_guide_hover": "#67839CFF",
+      "panel.indent_guide_active": "#90B4D4FF",
+      "panel.overlay_background": "#242C30FF",
+      "panel.overlay_hover": "#1E262BFF",
+      "editor.indent_guide": "#435666FF",
+      "editor.indent_guide_active": "#90B4D4FF",
+      "minimap.thumb.background": "#A8D4FD47",
+      "minimap.thumb.hover_background": "#A8D4FD69"
+    }
+  }
+}

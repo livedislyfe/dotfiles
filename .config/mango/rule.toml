@@ -1,0 +1,56 @@
+# layout support:
+# tile,scroller,grid,deck,monocle,center_tile,vertical_tile,vertical_scroller
+
+[[rule.tag_rule]]
+id = 1
+layout_name = "tile"
+
+[[rule.tag_rule]]
+id = 2
+layout_name = "tile"
+
+[[rule.tag_rule]]
+id = 3
+layout_name = "tile"
+
+[[rule.tag_rule]]
+id = 4
+layout_name = "tile"
+
+[[rule.tag_rule]]
+id = 5
+layout_name = "tile"
+
+[[rule.tag_rule]]
+id = 6
+layout_name = "tile"
+
+[[rule.tag_rule]]
+id = 7
+layout_name = "tile"
+
+[[rule.tag_rule]]
+id = 8
+layout_name = "tile"
+
+[[rule.tag_rule]]
+id = 9
+layout_name = "tile"
+
+# layer rule
+
+[[rule.layer_rule]]
+animation_type_open = "zoom"
+layer_name = "rofi"
+
+[[rule.layer_rule]]
+animation_type_close = "zoom"
+layer_name = "rofi"
+
+[[rule.monitor_rule]]
+name = "eDP-1"
+width = 1366
+height = 768
+refresh = 60
+x = 0
+y = 10

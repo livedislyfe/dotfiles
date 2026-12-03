@@ -1,0 +1,3 @@
+[global]
+
+source = ["./appearance.toml", "./bind.toml", "./device.toml", "./env.toml", "./exec.toml", "./rule.toml", "./setting.toml", "./var.toml"]

@@ -1,0 +1,3 @@
+[global]
+
+exec_once = ["/home/mandations/.config/mango/autostart.sh"]
